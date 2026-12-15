@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Turkey: Izmir to Istanbul, 19 to 26 December</title>
+<meta name="claude:search" content="A personal travel website for an 8-day Turkey trip from 19 to 26 December 2026. It has a day-by-day itinerary, a drawn road-trip map from Izmir through Ephesus, Pamukkale, Lake Salda and the Lycian coast to Antalya, then Istanbul. It also lists attractions with illustrations, local food, cultural experiences, driving legs and a packing checklist. Similar to a trip planner or travel guide.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap">
+<style>
+:root{
+  --bg:#faf6ef;--surface:#ffffff;--ink:#1f2a33;--muted:#5d6b76;--line:#e6dccb;
+  --accent:#c4452d;--accent2:#0f7c8a;--gold:#c8902f;--sky:#cfe8f1;--sun:#f6c453;
+  --hill:#cdb784;--hill2:#a9926a;--stone:#efe6d3;--water:#2a9bb0;--roof:#c4452d;
+  --land:#efe7d6;--sea:#bfe0ea;--nav:rgba(250,246,239,.94);--chip:#f1e9d9;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#14191d;--surface:#1d252b;--ink:#eae6dd;--muted:#9aa7b0;--line:#2e3a42;
+    --accent:#ef7a5f;--accent2:#4fc3d3;--gold:#e0b04f;--sky:#1c3140;--sun:#e9c46a;
+    --hill:#5b4f3a;--hill2:#473d2d;--stone:#7a6e56;--water:#1d6f80;--roof:#d9694f;
+    --land:#222a2e;--sea:#16313c;--nav:rgba(20,25,29,.94);--chip:#26323a;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#14191d;--surface:#1d252b;--ink:#eae6dd;--muted:#9aa7b0;--line:#2e3a42;
+  --accent:#ef7a5f;--accent2:#4fc3d3;--gold:#e0b04f;--sky:#1c3140;--sun:#e9c46a;
+  --hill:#5b4f3a;--hill2:#473d2d;--stone:#7a6e56;--water:#1d6f80;--roof:#d9694f;
+  --land:#222a2e;--sea:#16313c;--nav:rgba(20,25,29,.94);--chip:#26323a;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);height:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:30}
+a{color:var(--accent2)}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px}
+nav a:hover{background:var(--chip)}
+nav .brand{font-family:var(--serif);font-weight:800;margin-right:6px;color:var(--accent)}
+nav button.theme{margin-left:auto;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 11px;font-size:14px;cursor:pointer}
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(135deg,#0f5e6b 0%,#1b8a97 45%,#d98b3a 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,236,170,.55),transparent 38%)}
+.hero .wrap{position:relative;z-index:1;padding-top:56px;padding-bottom:44px}
+.hero small{letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.9}
+.hero h1{font-size:clamp(34px,7vw,64px);font-weight:800;margin:10px 0 12px}
+.hero p{max-width:620px;font-size:18px;margin:0 0 24px;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;max-width:720px}
+.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:12px 14px;backdrop-filter:blur(4px)}
+.stat b{display:block;font-family:var(--serif);font-size:26px}
+.stat span{font-size:13px;opacity:.92}
+section{padding:46px 0 6px}
+section>.wrap>h2{font-size:clamp(26px,4vw,36px);margin-bottom:6px}
+.lead{color:var(--muted);margin:0 0 22px;max-width:700px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px}
+/* map */
+.mapbox{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
+.mapbox .card{padding:10px}
+svg.map{width:100%;height:auto;display:block;border-radius:10px}
+.detail{padding:18px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 70px)}
+.detail .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--chip);padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.detail h3{font-size:24px;margin-bottom:6px}
+.detail p{margin:6px 0 12px;color:var(--muted)}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:10px;background:var(--accent2);color:#fff;margin:0 8px 8px 0}
+.btn.alt{background:var(--chip);color:var(--ink);border:1px solid var(--line)}
+.pin{cursor:pointer}
+.pin:focus{outline:none}
+.pin:focus circle.dot,.pin:hover circle.dot{stroke:var(--ink);stroke-width:3}
+/* days */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;scrollbar-width:thin}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer;text-align:left}
+.tabs button small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.tabs button[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tabs button[aria-selected="true"] small{color:rgba(255,255,255,.85)}
+.daypanel{padding:22px}
+.daypanel h3{font-size:26px}
+.daypanel .sub{color:var(--muted);margin:4px 0 16px}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 16px}
+.tl li::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--surface)}
+.tl .t{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--accent2)}
+.tl b{display:block}
+.tl span.d{color:var(--muted);font-size:15px}
+.stay{margin-top:4px;padding:10px 14px;border-radius:12px;background:var(--chip);font-size:14px}
+.risk{margin-top:10px;padding:10px 14px;border-radius:12px;border:1px dashed var(--gold);font-size:14px}
+/* cards grid */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.place{overflow:hidden;display:flex;flex-direction:column}
+.place .art{aspect-ratio:320/170;background:var(--sky)}
+.place .art svg{width:100%;height:100%;display:block}
+.place .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.place .meta{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.place h3{font-size:20px}
+.place p{margin:0;color:var(--muted);font-size:15px}
+.place .tip{font-size:14px;background:var(--chip);border-radius:10px;padding:8px 10px}
+.place .links{margin-top:auto;padding-top:6px}
+.place .links a{font-size:13px;font-weight:700;margin-right:12px}
+.foodgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.food{padding:18px}
+.food h3{font-size:21px;margin-bottom:2px}
+.food .where{font-size:13px;color:var(--accent);font-weight:700;margin-bottom:10px}
+.food ul{list-style:none;margin:0;padding:0}
+.food li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.food li:first-child{border-top:0}
+.food li b{color:var(--ink)}
+.food li span{color:var(--muted)}
+.culture{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.cult{padding:18px}
+.cult .ic{font-size:28px}
+.cult h3{font-size:19px;margin:6px 0}
+.cult p{margin:0;color:var(--muted);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+.tablewrap{overflow-x:auto;padding:4px 14px 10px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+tr.sum td{font-weight:800;border-bottom:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
+.box{padding:18px}
+.box h3{font-size:20px;margin-bottom:8px}
+.box ul{margin:0;padding-left:20px;color:var(--muted)}
+.box li{margin:5px 0}
+.box li b{color:var(--ink)}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer;border-top:1px solid var(--line)}
+.check label:first-of-type{border-top:0}
+.check input{margin-top:4px;width:18px;height:18px;accent-color:var(--accent)}
+.check input:checked+span{text-decoration:line-through;opacity:.55}
+.phr{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+.phr b{font-family:var(--serif);color:var(--accent)}
+.phr span{color:var(--muted)}
+footer{margin-top:50px;padding:30px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:820px){
+  .mapbox{grid-template-columns:1fr}
+  .detail{position:static}
+}
+@media print{nav,.theme{display:none}.hero{color:#000;background:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">Turkey ’26</span>
+    <a href="#route">Route map</a>
+    <a href="#days">Itinerary</a>
+    <a href="#places">Places</a>
+    <a href="#food">Food</a>
+    <a href="#culture">Culture</a>
+    <a href="#drive">Driving</a>
+    <a href="#istanbul">Istanbul map</a>
+    <a href="#practical">Checklist</a>
+    <button class="theme" id="themeBtn" aria-label="Switch light or dark theme">Theme</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <small>19 to 26 December 2026</small>
+    <h1>Izmir to Istanbul, the slow way</h1>
+    <p>Ancient ruins, white travertine terraces, a turquoise lake, the Lycian coast road, then three days of bazaars, ferries and long meals in Istanbul.</p>
+    <div class="stats">
+      <div class="stat"><b>8</b><span>days, London to London</span></div>
+      <div class="stat"><b>~950 km</b><span>by car, Izmir to Antalya</span></div>
+      <div class="stat"><b>~14 h</b><span>of driving, spread over 3 days</span></div>
+      <div class="stat"><b>11</b><span>main stops</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="route">
+  <div class="wrap">
+    <h2>The road trip at a glance</h2>
+    <p class="lead">Tap a pin to see what happens at each stop. The map is a simplified drawing, so use the Google Maps buttons for turn-by-turn navigation.</p>
+    <div class="mapbox">
+      <div class="card"><svg class="map" id="roadMap" viewBox="0 0 800 660" role="img" aria-label="Map of the road trip from Izmir to Antalya"></svg></div>
+      <div class="card detail" id="detail"></div>
+    </div>
+  </div>
+</section>
+
+<section id="days">
+  <div class="wrap">
+    <h2>Day by day</h2>
+    <p class="lead">Sunset is around 5 pm in December, so the drives are planned for daylight. Pick a day.</p>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="card daypanel" id="daypanel" role="tabpanel"></div>
+  </div>
+</section>
+
+<section id="places">
+  <div class="wrap">
+    <h2>Main attractions</h2>
+    <p class="lead">Each card has an illustration of the place, a practical tip, and buttons to open it on Google Maps or see real photos.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="placegrid"></div>
+  </div>
+</section>
+
+<section id="food">
+  <div class="wrap">
+    <h2>What to eat, stop by stop</h2>
+    <p class="lead">Local dishes worth ordering in each place. Winter is citrus and olive season, so expect great oranges and very good olive oil.</p>
+    <div class="foodgrid" id="foodgrid"></div>
+  </div>
+</section>
+
+<section id="culture">
+  <div class="wrap">
+    <h2>Cultural experiences</h2>
+    <p class="lead">Things to do rather than just see, plus a few etiquette notes.</p>
+    <div class="culture" id="culturegrid"></div>
+  </div>
+</section>
+
+<section id="drive">
+  <div class="wrap">
+    <h2>Driving route</h2>
+    <p class="lead">Approximate distances and times without long stops. Open the full route in Google Maps, or each leg on its own.</p>
+    <p><a class="btn" id="fullRoute" target="_blank" rel="noopener">Open full route in Google Maps</a></p>
+    <div class="card tablewrap">
+      <table>
+        <thead><tr><th>Leg</th><th>Distance</th><th>Drive time</th><th>Road notes</th><th></th></tr></thead>
+        <tbody id="legs"></tbody>
+      </table>
+    </div>
+    <div class="two">
+      <div class="card box">
+        <h3>Driving tips</h3>
+        <ul>
+          <li><b>Daylight:</b> be off the cliff road (Day 4) before dusk if you can. Drop Demre if you start late.</li>
+          <li><b>Rental:</b> book an automatic early, confirm one-way drop-off at Antalya Airport, and ask for an HGS toll tag.</li>
+          <li><b>Rules:</b> drive on the right. Typical limits are 50 in towns, 90 on country roads and up to 120 on motorways.</li>
+          <li><b>Fuel:</b> top up before the mountain and coastal stretches. Stations thin out between Salda and Fethiye.</li>
+          <li><b>Weather:</b> check the forecast each night. Mountain sections can be foggy or icy, and coastal roads can have rockfall after rain.</li>
+        </ul>
+      </div>
+      <div class="card box">
+        <h3>The flight to Istanbul (Day 5)</h3>
+        <ul>
+          <li>Antalya Airport (AYT) to Istanbul takes about 1.5 hours and runs many times a day.</li>
+          <li><b>Istanbul Airport (IST)</b> is usually the better choice for the old city. <b>Sabiha Gökçen (SAW)</b> is fine if the fare is clearly cheaper, but plan around 90 minutes to reach Sultanahmet.</li>
+          <li>Check which airport your London flight uses on 26 December before booking the last hotel night.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="istanbul">
+  <div class="wrap">
+    <h2>Istanbul, 23 to 25 December</h2>
+    <p class="lead">Base yourself in Karaköy, Galata or Sultanahmet so most things are walkable or a short tram or ferry ride. Tap a pin for details. The map is schematic.</p>
+    <div class="mapbox">
+      <div class="card"><svg class="map" id="istMap" viewBox="0 0 760 660" role="img" aria-label="Schematic map of central Istanbul"></svg></div>
+      <div class="card detail" id="istDetail"></div>
+    </div>
+    <div class="two">
+      <div class="card box"><h3>Wed 23 Dec: Old city</h3><ul>
+        <li>Late lunch near Sultanahmet or in Karaköy</li>
+        <li>Hagia Sophia, Blue Mosque, Basilica Cistern</li>
+        <li>Sunset at Galata Tower</li>
+        <li>Meyhane dinner in Beyoğlu or Karaköy</li></ul></div>
+      <div class="card box"><h3>Thu 24 Dec: Palaces, bazaars, Asian side</h3><ul>
+        <li>Turkish breakfast, then Topkapı Palace</li>
+        <li>Spice Bazaar, fish sandwich at Eminönü, Grand Bazaar</li>
+        <li>Ferry to Kadıköy, dinner at Çiya Sofrası, sunset in Moda</li></ul></div>
+      <div class="card box"><h3>Fri 25 Dec: Slow day</h3><ul>
+        <li>Balat and Fener, Chora Church</li>
+        <li>Avoid mosque visits about 12 to 2 pm (Friday prayer)</li>
+        <li>Bosphorus cruise, Ortaköy kumpir</li>
+        <li>Hammam, then a farewell dinner</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="practical">
+  <div class="wrap">
+    <h2>Before you go</h2>
+    <p class="lead">Tick things off as you book them. Ticks are saved on this device only.</p>
+    <div class="two">
+      <div class="card box check" id="checklist"><h3>Checklist</h3></div>
+      <div>
+        <div class="card box">
+          <h3>Good to know</h3>
+          <ul>
+            <li><b>Money:</b> Turkish lira (TRY). Cards work almost everywhere, but carry some cash for small cafés, tips and markets. Tipping about 10% in restaurants is normal.</li>
+            <li><b>Entry:</b> check the current entry requirements for your passport, since an e-visa may apply.</li>
+            <li><b>Power:</b> type C and F plugs, 230 V. UK plugs need an adapter.</li>
+            <li><b>Packing:</b> layers and a rain jacket. Cool and wet inland, milder on the coast. Bring a scarf for mosques and shoes that are easy to take off.</li>
+            <li><b>Emergency number:</b> 112.</li>
+            <li><b>Tickets:</b> Ephesus, Hierapolis, Hagia Sophia and Topkapı have set opening hours that change in winter, so check them a day or two ahead.</li>
+          </ul>
+        </div>
+        <div class="card box" style="margin-top:16px">
+          <h3>Ten useful words</h3>
+          <div class="phr">
+            <b>Merhaba</b><span>Hello</span>
+            <b>Teşekkürler</b><span>Thank you</span>
+            <b>Lütfen</b><span>Please</span>
+            <b>Evet / Hayır</b><span>Yes / No</span>
+            <b>Hesap, lütfen</b><span>The bill, please</span>
+            <b>Ne kadar?</b><span>How much?</span>
+            <b>Çok güzel</b><span>Very beautiful or delicious</span>
+            <b>Afiyet olsun</b><span>Enjoy your meal</span>
+            <b>Su, lütfen</b><span>Water, please</span>
+            <b>Çay, lütfen</b><span>Tea, please</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Distances, times and opening hours are approximate. Confirm hotels, restaurants, ferries and site hours close to the date, since many places keep reduced winter schedules. Pictures on this page are illustrations. Use the photo buttons for real images.</div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- helpers ---------- */
+var enc=encodeURIComponent;
+function gm(q){return "https://www.google.com/maps/search/?api=1&query="+enc(q);}
+function gi(q){return "https://www.google.com/search?tbm=isch&q="+enc(q);}
+function dir(o,d,w){return "https://www.google.com/maps/dir/?api=1&origin="+enc(o)+"&destination="+enc(d)+(w&&w.length?"&waypoints="+w.map(enc).join("%7C"):"")+"&travelmode=driving";}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c];});}
+
+/* ---------- theme ---------- */
+var root=document.documentElement;
+try{var saved=localStorage.getItem("turkey-theme");if(saved)root.setAttribute("data-theme",saved);}catch(e){}
+$("themeBtn").addEventListener("click",function(){
+  var cur=root.getAttribute("data-theme");
+  if(!cur){cur=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
+  var next=cur==="dark"?"light":"dark";
+  root.setAttribute("data-theme",next);
+  try{localStorage.setItem("turkey-theme",next);}catch(e){}
+});
+
+/* ---------- illustrated scenes ---------- */
+function S(inner,sky){return '<svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="170" fill="'+(sky||"var(--sky)")+'"/><circle cx="262" cy="36" r="15" fill="var(--sun)"/>'+inner+'</svg>';}
+var ART={
+ruins:function(){var c="";for(var i=0;i<5;i++){var x=62+i*36,h=i===3?36:62;c+='<rect x="'+x+'" y="'+(132-h)+'" width="12" height="'+h+'" fill="var(--stone)"/><rect x="'+(x-3)+'" y="'+(130-h)+'" width="18" height="6" fill="var(--stone)"/>';}
+ return S('<path d="M0 118 Q80 92 160 112 T320 102 V170 H0Z" fill="var(--hill)"/><rect y="132" width="320" height="38" fill="var(--hill2)"/><rect x="59" y="60" width="96" height="7" fill="var(--stone)"/>'+c+'<rect x="226" y="108" width="40" height="24" fill="var(--stone)"/><path d="M230 132v-14a16 16 0 0 1 32 0v14" fill="var(--hill2)"/>');},
+terraces:function(){var c="";for(var i=0;i<5;i++){var cy=82+i*16,rx=48+i*30;c+='<ellipse cx="160" cy="'+cy+'" rx="'+rx+'" ry="11" fill="#fff"/><ellipse cx="160" cy="'+(cy+2)+'" rx="'+(rx-14)+'" ry="5" fill="var(--water)" opacity=".85"/>';}
+ return S('<path d="M0 96 Q90 56 170 84 T320 70 V170H0Z" fill="var(--hill)"/>'+c);},
+lake:function(){return S('<path d="M0 92 L50 60 L96 86 L150 50 L210 90 L262 64 L320 92 V110H0Z" fill="var(--hill2)"/><rect y="104" width="320" height="66" fill="var(--water)"/><path d="M0 112 Q60 100 120 114 T240 108 T320 112 V124 Q250 132 180 124 T60 128 T0 124Z" fill="#fff" opacity=".92"/><path d="M30 146h60M130 154h80M220 144h60" stroke="#fff" stroke-width="2" opacity=".5" stroke-linecap="round"/>');},
+beach:function(){return S('<rect y="78" width="320" height="40" fill="var(--water)"/><path d="M0 118 Q100 104 200 118 T320 112 V170H0Z" fill="var(--hill)"/><path d="M0 116 Q100 102 200 116 T320 110" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/><rect x="214" y="92" width="11" height="40" fill="var(--stone)"/><rect x="211" y="89" width="17" height="5" fill="var(--stone)"/><rect x="238" y="106" width="11" height="26" fill="var(--stone)"/>');},
+harbor:function(){return S('<path d="M0 96 Q60 56 130 78 L130 112H0Z" fill="var(--hill)"/><g fill="var(--stone)"><rect x="12" y="76" width="22" height="18"/><rect x="40" y="70" width="20" height="22"/><rect x="66" y="78" width="22" height="16"/><rect x="92" y="84" width="20" height="14"/></g><g fill="var(--roof)"><path d="M10 76l13-9 13 9z"/><path d="M38 70l12-8 12 8z"/><path d="M64 78l13-8 13 8z"/><path d="M90 84l12-7 12 7z"/></g><rect y="112" width="320" height="58" fill="var(--water)"/><path d="M170 140q30 12 70 0l-8 10h-54z" fill="var(--roof)"/><path d="M205 138V104l24 34z" fill="#fff"/><path d="M60 152q24 10 56 0l-6 8h-44z" fill="var(--stone)"/><path d="M88 150V126l18 24z" fill="#fff" opacity=".9"/>');},
+tomb:function(){return S('<path d="M0 170V70L60 40 120 58 180 30 250 62 320 44V170Z" fill="var(--hill2)"/><rect y="140" width="320" height="30" fill="var(--hill)"/><rect x="132" y="84" width="78" height="56" fill="var(--hill)"/><path d="M126 86L171 62 216 86z" fill="var(--stone)"/><rect x="140" y="94" width="8" height="46" fill="var(--stone)"/><rect x="194" y="94" width="8" height="46" fill="var(--stone)"/><rect x="154" y="104" width="34" height="36" fill="var(--hill2)"/>');},
+church:function(){return S('<path d="M0 120 Q100 100 200 118 T320 112V170H0Z" fill="var(--hill)"/><rect x="100" y="78" width="110" height="54" fill="var(--stone)"/><path d="M92 80L155 44 218 80z" fill="var(--roof)"/><path d="M142 132v-22a13 13 0 0 1 26 0v22z" fill="var(--hill2)"/><rect x="153" y="28" width="4" height="18" fill="var(--ink)"/><rect x="147" y="34" width="16" height="4" fill="var(--ink)"/><ellipse cx="60" cy="106" rx="12" ry="34" fill="#4d7a4a"/><ellipse cx="256" cy="108" rx="12" ry="32" fill="#4d7a4a"/>');},
+mosque:function(){return S('<path d="M0 128 Q100 112 200 126 T320 120V170H0Z" fill="var(--hill2)"/><path d="M96 124a64 56 0 0 1 128 0z" fill="var(--stone)"/><path d="M62 124a34 30 0 0 1 68 0z" fill="var(--stone)" opacity=".9"/><path d="M190 124a34 30 0 0 1 68 0z" fill="var(--stone)" opacity=".9"/><rect x="40" y="52" width="9" height="76" fill="var(--stone)"/><path d="M38 52l6.5-18 6.5 18z" fill="var(--hill2)"/><rect x="271" y="52" width="9" height="76" fill="var(--stone)"/><path d="M269 52l6.5-18 6.5 18z" fill="var(--hill2)"/><rect x="150" y="62" width="20" height="8" fill="var(--hill2)"/><g fill="var(--hill)"><rect x="118" y="104" width="8" height="14" rx="4"/><rect x="156" y="102" width="8" height="16" rx="4"/><rect x="194" y="104" width="8" height="14" rx="4"/></g>');},
+tower:function(){var h="";for(var i=0;i<8;i++){var x=i*40,hh=26+((i*17)%22);h+='<rect x="'+x+'" y="'+(140-hh)+'" width="34" height="'+hh+'" fill="'+(i%2?"var(--stone)":"var(--hill)")+'"/><path d="M'+(x-2)+' '+(140-hh)+'l19-12 19 12z" fill="var(--roof)"/>';}
+ return S('<path d="M0 120 Q160 80 320 120V170H0Z" fill="var(--hill2)"/>'+h+'<rect x="140" y="52" width="40" height="80" fill="var(--stone)"/><rect x="134" y="62" width="52" height="7" fill="var(--hill2)"/><path d="M142 52l18-34 18 34z" fill="var(--roof)"/><rect x="150" y="84" width="6" height="12" fill="var(--hill2)"/><rect x="164" y="84" width="6" height="12" fill="var(--hill2)"/>');},
+palace:function(){return S('<path d="M0 126 Q100 110 200 124 T320 118V170H0Z" fill="var(--hill2)"/><rect x="40" y="86" width="240" height="44" fill="var(--stone)"/><g fill="var(--hill2)"><rect x="56" y="98" width="10" height="20" rx="5"/><rect x="84" y="98" width="10" height="20" rx="5"/><rect x="112" y="98" width="10" height="20" rx="5"/><rect x="198" y="98" width="10" height="20" rx="5"/><rect x="226" y="98" width="10" height="20" rx="5"/><rect x="254" y="98" width="10" height="20" rx="5"/></g><rect x="146" y="46" width="28" height="84" fill="var(--stone)"/><path d="M142 46l18-30 18 30z" fill="var(--roof)"/><rect x="153" y="64" width="14" height="22" rx="7" fill="var(--hill2)"/><path d="M40 86a12 12 0 0 1 24 0z" fill="var(--roof)"/><path d="M256 86a12 12 0 0 1 24 0z" fill="var(--roof)"/><ellipse cx="18" cy="108" rx="9" ry="28" fill="#4d7a4a"/><ellipse cx="302" cy="108" rx="9" ry="28" fill="#4d7a4a"/>');},
+bazaar:function(){var a="",l="";for(var i=0;i<4;i++){var x=20+i*76;a+='<path d="M'+x+' 150V84a30 30 0 0 1 60 0v66z" fill="var(--stone)"/><path d="M'+(x+8)+' 150V86a22 22 0 0 1 44 0v64z" fill="var(--hill2)"/>';l+='<line x1="'+(x+30)+'" y1="40" x2="'+(x+30)+'" y2="66" stroke="var(--ink)" opacity=".5"/><circle cx="'+(x+30)+'" cy="72" r="7" fill="'+(i%2?"var(--roof)":"var(--sun)")+'"/>';}
+ return S('<rect y="0" width="320" height="170" fill="var(--hill2)" opacity=".35"/>'+a+l+'<rect y="150" width="320" height="20" fill="var(--hill)"/><rect x="44" y="130" width="14" height="20" fill="var(--roof)"/><rect x="120" y="134" width="14" height="16" fill="var(--sun)"/><rect x="196" y="130" width="14" height="20" fill="var(--accent2)"/>');},
+cistern:function(){var c="";for(var r=0;r<2;r++)for(var i=0;i<7;i++){var x=18+i*44+(r?22:0),y=r?60:40,h=r?70:90;c+='<rect x="'+x+'" y="'+y+'" width="'+(r?9:12)+'" height="'+h+'" fill="var(--stone)" opacity="'+(r?".7":".95")+'"/>';}
+ return '<svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="170" fill="var(--hill2)"/><rect y="0" width="320" height="170" fill="#000" opacity=".25"/>'+c+'<rect y="132" width="320" height="38" fill="var(--water)" opacity=".75"/><circle cx="160" cy="20" r="6" fill="var(--sun)" opacity=".6"/></svg>';},
+ferry:function(){return S('<rect y="108" width="320" height="62" fill="var(--water)"/><path d="M0 108V96q30-6 60 0v12zM60 108V82a26 22 0 0 1 52 0v26zM116 108V92q30-4 60 0v16z" fill="var(--hill2)" opacity=".7"/><rect x="82" y="50" width="5" height="40" fill="var(--hill2)" opacity=".7"/><path d="M194 140l10 14h80l12-14z" fill="var(--roof)"/><rect x="210" y="122" width="62" height="18" fill="#fff"/><rect x="224" y="108" width="34" height="14" fill="#fff"/><rect x="236" y="96" width="10" height="12" fill="var(--ink)"/><g stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"><path d="M40 42q6-8 12 0q6-8 12 0"/><path d="M96 26q5-6 10 0q5-6 10 0"/></g><path d="M20 130h80M60 146h90M170 160h120" stroke="#fff" stroke-width="2" opacity=".35" stroke-linecap="round"/>');},
+village:function(){var c="",cols=["var(--roof)","var(--sun)","var(--accent2)","var(--stone)"];for(var i=0;i<7;i++){var x=14+i*42,y=96+((i*13)%26);c+='<rect x="'+x+'" y="'+y+'" width="30" height="'+(140-y)+'" fill="'+cols[i%4]+'"/><path d="M'+(x-3)+' '+y+'l18-14 18 14z" fill="var(--roof)"/><rect x="'+(x+10)+'" y="'+(y+14)+'" width="8" height="10" fill="var(--hill2)"/>';}
+ return S('<path d="M0 100 Q80 60 170 92 T320 76V170H0Z" fill="var(--hill)"/>'+c+'<rect y="140" width="320" height="30" fill="var(--hill2)"/><g fill="#6a9a4b"><circle cx="30" cy="150" r="5"/><circle cx="44" cy="154" r="5"/><circle cx="250" cy="152" r="5"/><circle cx="266" cy="156" r="5"/></g>');}
+};
+
+/* ---------- road trip data ---------- */
+var STOPS=[
+ {id:"izmir",name:"Izmir",lon:27.14,lat:38.42,day:"Day 1 · Sat 19 Dec",q:"Alsancak, Izmir",dx:10,dy:-12,
+  text:"Land at 7:30 pm. Collect the car if the desk is open late, check in at your hotel in Alsancak, and have a light late dinner. Early night."},
+ {id:"selcuk",name:"Selçuk · Ephesus · Şirince",lon:27.34,lat:37.94,day:"Day 2 · Sun 20 Dec",q:"Ephesus Ancient City",dx:-8,dy:22,anchor:"end",
+  text:"Leave by 7:30 am. Ephesus at opening, then lunch in the hill village of Şirince (gözleme, olive oil dishes, fruit wine) before the drive inland."},
+ {id:"pamukkale",name:"Pamukkale",lon:29.12,lat:37.92,day:"Day 2 night · Day 3 morning",q:"Pamukkale Travertines",dx:12,dy:-12,
+  text:"Arrive about 4:30 pm for sunset on the white terraces. Dinner of tandır lamb. Next morning: Hierapolis and the thermal pool, leaving by about 10:30."},
+ {id:"salda",name:"Lake Salda",lon:29.68,lat:37.55,day:"Day 3 · Mon 21 Dec",q:"Lake Salda, Burdur",dx:12,dy:-10,
+  text:"White shores and turquoise water, often called the Maldives of Turkey. Give it about 1.5 hours, then keep to a fixed departure time for Fethiye."},
+ {id:"fethiye",name:"Fethiye",lon:29.12,lat:36.62,day:"Day 3 night",q:"Fethiye Harbour",dx:-12,dy:5,anchor:"end",
+  text:"Arrive around dusk. Dinner on the harbour, where you choose fresh fish and the restaurant cooks it. Overnight."},
+ {id:"patara",name:"Patara",lon:29.31,lat:36.27,day:"Day 4 · Tue 22 Dec",q:"Patara Beach",dx:-12,dy:14,anchor:"end",
+  text:"Leave Fethiye by 8 am. A huge, empty beach backed by Lycian ruins. About 45 minutes here. Kalkan is a good coffee stop on the way."},
+ {id:"kas",name:"Kaş",lon:29.64,lat:36.2,day:"Day 4",q:"Kaş Harbour",dx:0,dy:24,anchor:"middle",
+  text:"A relaxed harbour town. Lunch or coffee with a sea view, meze and seafood."},
+ {id:"demre",name:"Demre",lon:29.99,lat:36.24,day:"Day 4",q:"St. Nicholas Church, Demre",dx:10,dy:22,
+  text:"St. Nicholas Church, linked to the story of Santa Claus. Skip the Kekova boat detour unless you are ahead of schedule."},
+ {id:"antalya",name:"Antalya",lon:30.71,lat:36.89,day:"Day 4 night · Day 5 morning",q:"Kaleiçi, Antalya",dx:-10,dy:-14,anchor:"end",
+  text:"Final stretch is likely after dark but on a main road. Kaleiçi old town for piyaz and şiş köfte. Return the car, then fly to Istanbul on the morning of 23 Dec."}
+];
+var DAYCOL=["#c4452d","#0f7c8a","#c8902f","#7a5ca8","#4d7a4a"];
+function stopColor(s){
+  if(s.id==="izmir")return DAYCOL[0];
+  if(s.id==="selcuk"||s.id==="pamukkale")return DAYCOL[1];
+  if(s.id==="salda"||s.id==="fethiye")return DAYCOL[2];
+  return DAYCOL[3];
+}
+
+function drawRoad(){
+  var svg=$("roadMap");
+  var pxLon=174,pxLat=220,L0=26.8,T0=38.7;
+  function X(lon){return (lon-L0)*pxLon+30;}
+  function Y(lat){return (T0-lat)*pxLat+30;}
+  var sea=[[26.8,38.5],[27.04,38.4],[27.26,37.86],[27.27,37.38],[27.43,37.03],[28.27,36.85],[28.8,36.75],[29.1,36.6],[29.31,36.27],[29.64,36.2],[29.98,36.22],[30.15,36.3],[30.4,36.32],[30.56,36.6],[30.68,36.86],[31.1,36.86],[31.1,35.9],[26.8,35.9]];
+  var sp=sea.map(function(p){return X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1);}).join(" ");
+  var h='<rect width="800" height="660" fill="var(--land)"/><polygon points="'+sp+'" fill="var(--sea)"/>';
+  h+='<text x="'+X(27.0)+'" y="'+Y(37.55)+'" font-size="14" fill="var(--muted)" font-style="italic" text-anchor="middle">Aegean Sea</text>';
+  h+='<text x="'+X(29.2)+'" y="'+Y(36.0)+'" font-size="14" fill="var(--muted)" font-style="italic" text-anchor="middle">Mediterranean Sea</text>';
+  var pts=STOPS.map(function(s){return X(s.lon).toFixed(1)+","+Y(s.lat).toFixed(1);});
+  h+='<polyline points="'+pts.join(" ")+'" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 9" />';
+  h+='<polyline points="'+pts.join(" ")+'" fill="none" stroke="var(--accent)" stroke-width="2" opacity=".55" stroke-linejoin="round"/>';
+  var ax=X(30.71),ay=Y(36.89);
+  h+='<path d="M'+ax+' '+ay+' Q 770 300 770 60" fill="none" stroke="var(--accent2)" stroke-width="2" stroke-dasharray="6 6"/><path d="M764 70l6-14 6 14z" fill="var(--accent2)"/>';
+  h+='<text x="774" y="42" font-size="13" font-weight="700" fill="var(--accent2)" text-anchor="end">Fly to Istanbul · 23 Dec</text>';
+  STOPS.forEach(function(s,i){
+    var x=X(s.lon),y=Y(s.lat);
+    h+='<g class="pin" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.name)+'"><circle class="dot" cx="'+x+'" cy="'+y+'" r="13" fill="'+stopColor(s)+'" stroke="var(--surface)" stroke-width="3"/><text x="'+x+'" y="'+(y+4.5)+'" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">'+(i+1)+'</text>';
+    h+='<text x="'+(x+(s.dx||10))+'" y="'+(y+(s.dy||-12))+'" font-size="14" font-weight="700" fill="var(--ink)" text-anchor="'+(s.anchor||"start")+'" paint-order="stroke" stroke="var(--land)" stroke-width="4">'+esc(s.name)+'</text></g>';
+  });
+  h+='<g transform="translate(24,600)" font-size="12" fill="var(--muted)"><circle cx="6" cy="0" r="6" fill="'+DAYCOL[0]+'"/><text x="18" y="4">Day 1</text><circle cx="76" cy="0" r="6" fill="'+DAYCOL[1]+'"/><text x="88" y="4">Day 2</text><circle cx="146" cy="0" r="6" fill="'+DAYCOL[2]+'"/><text x="158" y="4">Day 3</text><circle cx="216" cy="0" r="6" fill="'+DAYCOL[3]+'"/><text x="228" y="4">Day 4</text></g>';
+  svg.innerHTML=h;
+  function show(i){
+    var s=STOPS[i],prev=i>0?STOPS[i-1]:null;
+    var html='<span class="tag">'+esc(s.day)+'</span><h3>'+esc(s.name)+'</h3><p>'+esc(s.text)+'</p>';
+    html+='<a class="btn" target="_blank" rel="noopener" href="'+gm(s.q)+'">Open on Maps</a>';
+    if(prev)html+='<a class="btn alt" target="_blank" rel="noopener" href="'+dir(prev.q,s.q)+'">Directions from '+esc(prev.name.split(" ")[0])+'</a>';
+    html+='<a class="btn alt" target="_blank" rel="noopener" href="'+gi(s.q)+'">Photos</a>';
+    $("detail").innerHTML=html;
+  }
+  Array.prototype.forEach.call(svg.querySelectorAll(".pin"),function(g){
+    var i=+g.getAttribute("data-i");
+    g.addEventListener("click",function(){show(i);});
+    g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(i);}});
+  });
+  show(0);
+}
+
+/* ---------- itinerary ---------- */
+var DAYS=[
+ {n:1,date:"Sat 19 Dec",title:"Arrive in Izmir",sub:"London to Izmir, evening in Alsancak",
+  blocks:[
+   ["7:30 pm","Land in Izmir","Collect bags and, if the desk is open late, pick up the rental car. Ask about a flexible pickup time when you book."],
+   ["About 9 pm","Check in, Alsancak","A lively, walkable neighbourhood for a late dinner."],
+   ["Dinner","Light and local","Kumru, boyoz or Aegean meze if anything is still open. Sleep early."]],
+  stay:"Alsancak, Izmir"},
+ {n:2,date:"Sun 20 Dec",title:"Ephesus, Şirince and on to Pamukkale",sub:"About 4.5 to 5 hours of driving",
+  blocks:[
+   ["7:30 am","Leave Izmir","About 1 hour to Selçuk."],
+   ["8:00 am","Ephesus at opening","Quiet ruins before the tour buses. Allow about 2 hours for the Library of Celsus, the Great Theatre and the Terrace Houses."],
+   ["Late morning","Selçuk","Short stop at the Basilica of St. John if time allows."],
+   ["Lunch","Şirince village","Gözleme, olive oil mezes and a taste of fruit wine. Leave by about 1:30 pm."],
+   ["Afternoon","Drive to Pamukkale","About 2.5 to 3 hours along the Büyük Menderes valley."],
+   ["About 4:30 pm","Travertines at sunset","Head straight to the terraces. Dinner of tandır lamb."]],
+  stay:"Pamukkale",
+  risk:"Sunset is about 5 pm, so keep to the timings to arrive in good light."},
+ {n:3,date:"Mon 21 Dec",title:"Hierapolis, Lake Salda and Fethiye",sub:"About 5 hours of driving",
+  blocks:[
+   ["Morning","Hierapolis and the thermal pool","Walk the terraces and the ancient city, then swim in the Antique Pool if you like. Leave by about 10:30 am."],
+   ["Midday","Lake Salda","About 2 hours away. White shores and turquoise water. Spend about 1.5 hours."],
+   ["Afternoon","Drive to Fethiye","About 3 hours. You will arrive around dusk, so keep the Salda stop to a fixed time."],
+   ["Evening","Harbour dinner","Choose fresh fish at the harbour, with meze."]],
+  stay:"Fethiye",
+  risk:"Mountain roads can be foggy or icy. Check the forecast the night before."},
+ {n:4,date:"Tue 22 Dec",title:"The coast road to Antalya",sub:"About 5.5 hours of driving, the longest day",
+  blocks:[
+   ["8:00 am","Leave Fethiye","Head south on the D400, with cliffs above the Mediterranean."],
+   ["Mid-morning","Patara","A huge empty beach and Lycian ruins. About 45 minutes."],
+   ["Late morning","Kalkan or Kaş","Coffee or lunch with a sea view. Kaş has a pretty harbour."],
+   ["Afternoon","Demre","St. Nicholas Church. Skip Kekova unless you are ahead of schedule."],
+   ["Dusk","Final stretch to Antalya","About 2.25 hours from Demre. Likely after dark but on a main road."],
+   ["Evening","Kaleiçi","Piyaz and şiş köfte in the old town, if you have energy."]],
+  stay:"Antalya",
+  risk:"If you start late or the weather turns, drop Demre and go straight to Antalya."},
+ {n:5,date:"Wed 23 Dec",title:"Fly to Istanbul: old city highlights",sub:"Morning flight, afternoon in Sultanahmet",
+  blocks:[
+   ["Morning","Return the car, fly to Istanbul","About 1.5 hours. Check in at your hotel in Karaköy, Galata or Sultanahmet."],
+   ["Late lunch","Köfte or a lokanta","A classic Sultanahmet köfte place, or home-style dishes in Karaköy."],
+   ["Afternoon","Hagia Sophia, Blue Mosque, Basilica Cistern","All close together, so it is easy without rushing."],
+   ["Sunset","Galata Tower","Walk or take the tram for the view."],
+   ["Dinner","Meyhane","Meze, fish and a long, slow evening in Beyoğlu or Karaköy."]],
+  stay:"Karaköy, Galata or Sultanahmet"},
+ {n:6,date:"Thu 24 Dec",title:"Palaces, bazaars and the Asian side",sub:"A full day",
+  blocks:[
+   ["Morning","Turkish breakfast","A village-style spread in Cihangir or Çukurcuma."],
+   ["Late morning","Topkapı Palace","Add the Harem section if you have time."],
+   ["Midday","Spice Bazaar, Eminönü, Grand Bazaar","Fish sandwich by the water, then Turkish coffee and baklava in the bazaar."],
+   ["Afternoon","Ferry to Kadıköy","A cheap, scenic crossing and an experience in itself."],
+   ["Evening","Kadıköy dinner","Çiya Sofrası or another spot for Anatolian regional dishes, then a sunset walk in Moda."]],
+  stay:"Same hotel"},
+ {n:7,date:"Fri 25 Dec",title:"A slower day",sub:"Neighbourhoods, water and a hammam",
+  blocks:[
+   ["Morning","Balat and Fener","Colourful streets, cafés and old churches. Chora Church if you want more history."],
+   ["12 to 2 pm","Lunch in Balat","Plan around Friday midday prayer and avoid mosque visits in this window."],
+   ["Afternoon","Bosphorus ferry or cruise","Ortaköy for kumpir and waterside views, or Dolmabahçe Palace."],
+   ["Evening","Hammam","Çemberlitaş and Cağaloğlu are well known. Then a farewell dinner."]],
+  stay:"Same hotel, near your airport transfer if the flight is very early"},
+ {n:8,date:"Sat 26 Dec",title:"Fly home",sub:"Early morning departure",
+  blocks:[
+   ["Night before","Book your airport transfer","Airports are 45 to 75 minutes from the centre. Aim to arrive about 3 hours before an international flight."],
+   ["Early morning","Fly Istanbul to London","Check which airport your flight uses."]],
+  stay:""}
+];
+function drawDays(){
+  var tabs=$("tabs"),panel=$("daypanel");
+  tabs.innerHTML=DAYS.map(function(d,i){return '<button role="tab" aria-selected="'+(i===0)+'" data-i="'+i+'">Day '+d.n+'<small>'+d.date+'</small></button>';}).join("");
+  function show(i){
+    var d=DAYS[i];
+    Array.prototype.forEach.call(tabs.children,function(b,j){b.setAttribute("aria-selected",j===i?"true":"false");});
+    var h='<h3>'+esc(d.title)+'</h3><p class="sub">'+esc(d.date)+' · '+esc(d.sub)+'</p><ul class="tl">';
+    d.blocks.forEach(function(b){h+='<li><div class="t">'+esc(b[0])+'</div><b>'+esc(b[1])+'</b><span class="d">'+esc(b[2])+'</span></li>';});
+    h+='</ul>';
+    if(d.stay)h+='<div class="stay"><b>Sleep:</b> '+esc(d.stay)+'</div>';
+    if(d.risk)h+='<div class="risk"><b>Watch out:</b> '+esc(d.risk)+'</div>';
+    panel.innerHTML=h;
+  }
+  tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(+b.getAttribute("data-i"));});
+  show(0);
+}
+
+/* ---------- attractions ---------- */
+var PLACES=[
+ {n:"Ephesus",loc:"Selçuk",reg:"Aegean",art:"ruins",day:"Day 2",q:"Ephesus Ancient City",
+  b:"One of the best-preserved Roman cities in the world. Marble streets lead to the Library of Celsus and the Great Theatre.",tip:"Arrive at opening and see the Terrace Houses, which have remarkable mosaics."},
+ {n:"Şirince",loc:"Near Selçuk",reg:"Aegean",art:"village",day:"Day 2",q:"Şirince Village",
+  b:"A hillside village of stone houses, vineyards and fruit orchards, known for fruit wines and olive oil.",tip:"Come for a long lunch and a stroll up the lanes rather than a rushed stop."},
+ {n:"Pamukkale and Hierapolis",loc:"Denizli",reg:"Aegean",art:"terraces",day:"Days 2 to 3",q:"Pamukkale Travertines",
+  b:"White calcium terraces filled with warm turquoise water, above the ruins of the Roman spa city of Hierapolis.",tip:"Be there for sunset, and bring a swimsuit for the Antique Pool in the morning."},
+ {n:"Lake Salda",loc:"Burdur",reg:"Lycian coast",art:"lake",day:"Day 3",q:"Lake Salda",
+  b:"A crater lake with brilliant white shores and clear blue-green water, so unusual that it is compared to the Maldives.",tip:"Keep to a fixed time here, since daylight is short and Fethiye is 3 hours away."},
+ {n:"Fethiye",loc:"Muğla",reg:"Lycian coast",art:"tomb",day:"Day 3",q:"Fethiye Amyntas Rock Tombs",
+  b:"A harbour town below the Amyntas rock tombs, carved into the cliff face by the ancient Lycians.",tip:"Choose your fish at the harbour and ask for it grilled."},
+ {n:"Patara",loc:"Antalya province",reg:"Lycian coast",art:"beach",day:"Day 4",q:"Patara Beach",
+  b:"A very long sandy beach with dunes and the ruins of a Lycian city that has a famous ancient lighthouse and parliament.",tip:"Winter makes it nearly empty, which is exactly the appeal."},
+ {n:"Kaş and Kalkan",loc:"Lycian coast",reg:"Lycian coast",art:"harbor",day:"Day 4",q:"Kaş Harbour",
+  b:"Whitewashed houses and bougainvillea above a small harbour, with Lycian tombs scattered through town.",tip:"Stop for coffee or a seafood lunch and take in the sea view."},
+ {n:"St. Nicholas Church",loc:"Demre",reg:"Lycian coast",art:"church",day:"Day 4",q:"St. Nicholas Church Demre",
+  b:"A Byzantine church linked with Saint Nicholas, the bishop whose story inspired Santa Claus.",tip:"Add the nearby Myra rock tombs if you have 30 spare minutes."},
+ {n:"Kaleiçi, Antalya",loc:"Antalya",reg:"Antalya",art:"harbor",day:"Day 4",q:"Kaleiçi Antalya",
+  b:"The old town, with Ottoman houses, narrow lanes, Hadrian’s Gate and a small harbour below the cliffs.",tip:"Walk it at dusk, then eat piyaz and şiş köfte nearby."},
+ {n:"Hagia Sophia and Blue Mosque",loc:"Sultanahmet",reg:"Istanbul",art:"mosque",day:"Day 5",q:"Hagia Sophia Istanbul",
+  b:"Two landmarks facing each other across a park. Hagia Sophia is a 6th-century marvel, and the Blue Mosque is known for its tiles and six minarets.",tip:"Dress modestly and avoid prayer times. Buy tickets ahead where possible."},
+ {n:"Basilica Cistern",loc:"Sultanahmet",reg:"Istanbul",art:"cistern",day:"Day 5",q:"Basilica Cistern Istanbul",
+  b:"A vast underground Roman water reservoir with a forest of columns and atmospheric lighting.",tip:"Go late in the day to avoid queues, and watch your step on the wet walkways."},
+ {n:"Galata Tower",loc:"Galata",reg:"Istanbul",art:"tower",day:"Day 5",q:"Galata Tower Istanbul",
+  b:"A medieval tower with a panoramic view over the Golden Horn, the old city and the Bosphorus.",tip:"Climb for sunset, and wander the steep streets of Galata afterwards."},
+ {n:"Topkapı Palace",loc:"Sultanahmet",reg:"Istanbul",art:"palace",day:"Day 6",q:"Topkapi Palace",
+  b:"The sultans’ palace for nearly four centuries, with courtyards, treasury, tiled rooms and the Harem.",tip:"Go early and allow 2 to 3 hours. The Harem is a separate ticket."},
+ {n:"Grand and Spice Bazaars",loc:"Fatih",reg:"Istanbul",art:"bazaar",day:"Day 6",q:"Grand Bazaar Istanbul",
+  b:"A covered maze of thousands of shops, with the aromatic Spice Bazaar a short walk away near the water.",tip:"Bargain politely, accept the tea, and buy spices and Turkish delight at the Spice Bazaar."},
+ {n:"Bosphorus ferry to Kadıköy",loc:"Eminönü to Asia",reg:"Istanbul",art:"ferry",day:"Day 6",q:"Eminönü Kadıköy ferry",
+  b:"A cheap public ferry crossing between two continents, with gulls, tea and a changing skyline.",tip:"Get a simit and a tea on board, and sit outside if the weather is mild."},
+ {n:"Balat and Fener",loc:"Golden Horn",reg:"Istanbul",art:"village",day:"Day 7",q:"Balat Istanbul",
+  b:"Colourful historic streets with cafés, antique shops and old Greek and Jewish heritage.",tip:"Visit before lunch, and add the Chora Church if you want more history."}
+];
+var REGIONS=["All","Aegean","Lycian coast","Antalya","Istanbul"];
+function drawPlaces(){
+  var chips=$("chips"),grid=$("placegrid"),cur="All";
+  function render(){
+    chips.innerHTML=REGIONS.map(function(r){return '<button aria-pressed="'+(r===cur)+'" data-r="'+r+'">'+r+'</button>';}).join("");
+    grid.innerHTML=PLACES.filter(function(p){return cur==="All"||p.reg===cur;}).map(function(p){
+      return '<article class="card place"><div class="art">'+ART[p.art]()+'</div><div class="body"><div class="meta">'+esc(p.day)+' · '+esc(p.loc)+'</div><h3>'+esc(p.n)+'</h3><p>'+esc(p.b)+'</p><div class="tip"><b>Tip:</b> '+esc(p.tip)+'</div><div class="links"><a target="_blank" rel="noopener" href="'+gm(p.q)+'">Open in Maps</a><a target="_blank" rel="noopener" href="'+gi(p.q)+'">See real photos</a></div></div></article>';
+    }).join("");
+  }
+  chips.addEventListener("click",function(e){var b=e.target.closest("button");if(b){cur=b.getAttribute("data-r");render();}});
+  render();
+}
+
+/* ---------- food ---------- */
+var FOOD=[
+ {t:"Izmir",w:"Day 1",i:[["Boyoz","Flaky Izmir pastry, best at breakfast"],["Gevrek","Sesame bagel, often with cheese and tea"],["Kumru","Toasted sandwich with sausage, cheese and tomato"],["Şambali","Syrupy semolina dessert"]]},
+ {t:"Selçuk and Şirince",w:"Day 2",i:[["Gözleme","Thin flatbread filled with cheese, spinach or potato"],["Olive oil mezes","Cold vegetable dishes cooked in olive oil"],["Şirince fruit wine","Pomegranate, peach or blackberry, usually offered for tasting"]]},
+ {t:"Pamukkale and Denizli",w:"Days 2 to 3",i:[["Tandır","Lamb slow-cooked until falling apart"],["Denizli kebab","A regional take on grilled meat"],["Ayran","Salty yoghurt drink that pairs well with meat"]]},
+ {t:"Fethiye",w:"Day 3",i:[["Fresh fish","Pick it at the harbour and have it grilled"],["Meze plate","Hummus, ezme, eggplant, fresh greens"],["Rakı or lemonade","The classic fish companion, or a simple drink for those who prefer"]]},
+ {t:"Patara, Kalkan, Kaş",w:"Day 4",i:[["Gözleme at Patara","Rural-style flatbread by the beach"],["Grilled sea bream or sea bass","Simple and fresh on the coast"],["Fresh orange juice","Winter citrus is at its best"]]},
+ {t:"Antalya",w:"Days 4 to 5",i:[["Piyaz","White bean salad with tahini, egg and onions"],["Şiş köfte","Grilled meatballs on skewers"],["Antalya hummus","Smooth, spiced, served with bread"]]},
+ {t:"Istanbul",w:"Days 5 to 8",i:[["Turkish breakfast","Cheeses, olives, eggs, honey, kaymak, simit and endless tea"],["Balık ekmek","Fish sandwich by the water at Eminönü"],["Pide and lahmacun","Turkish flatbreads, topped with meat or cheese"],["Baklava and Turkish coffee","Try Karaköy for classic pastry shops"],["Meyhane dinner","Meze, fish and conversation that lasts for hours"],["Midye dolma and kumpir","Street snacks for an evening walk"]]}
+];
+function drawFood(){
+  $("foodgrid").innerHTML=FOOD.map(function(f){
+    return '<div class="card food"><h3>'+esc(f.t)+'</h3><div class="where">'+esc(f.w)+'</div><ul>'+f.i.map(function(x){return '<li><b>'+esc(x[0])+'</b><br><span>'+esc(x[1])+'</span></li>';}).join("")+'</ul></div>';
+  }).join("");
+}
+
+/* ---------- culture ---------- */
+var CULT=[
+ ["🕌","Visiting a mosque","Remove your shoes, cover shoulders and knees, and bring a scarf. Avoid visits during prayer, especially around midday on Friday."],
+ ["🛁","A traditional hammam","A steam room, a scrub and a foam wash. Çemberlitaş and Cağaloğlu in Istanbul are historic choices. Check prices and what is included."],
+ ["🍵","Tea and hospitality","Shopkeepers often offer tea. Accepting is polite and does not oblige you to buy. Try it at the Grand Bazaar."],
+ ["🛍️","Bazaar bargaining","Start around half to two-thirds of the first price at the Grand Bazaar, stay friendly, and be ready to walk away politely."],
+ ["🌀","Whirling dervish ceremony","The Sema is a spiritual ritual. Istanbul has venues that hold performances, so check schedules and book a respectful, authentic one."],
+ ["🏛️","Layers of history","Greek, Roman, Lycian, Byzantine and Ottoman heritage appear one after another along this route, from Ephesus to St. Nicholas to Topkapı."],
+ ["☕","Breakfast as an event","Turkish breakfast is a long, social meal. Order a spread to share and take your time."],
+ ["⛴️","Life on the water","Ferries are public transport, and also the best views. Sit outside, feed the gulls simit crumbs, and watch the city slide by."]
+];
+function drawCulture(){
+  $("culturegrid").innerHTML=CULT.map(function(c){return '<div class="card cult"><div class="ic">'+c[0]+'</div><h3>'+esc(c[1])+'</h3><p>'+esc(c[2])+'</p></div>';}).join("");
+}
+
+/* ---------- driving legs ---------- */
+var LEGS=[
+ ["Izmir to Selçuk and Ephesus","80 km","~1 h","Motorway then local road","Izmir","Ephesus Ancient City",[]],
+ ["Selçuk to Şirince","9 km","~15 min","Winding village road","Ephesus Ancient City","Şirince",[]],
+ ["Şirince to Pamukkale","190 km","2.5 to 3 h","Motorway along the Büyük Menderes valley","Şirince","Pamukkale",[]],
+ ["Pamukkale to Lake Salda","150 km","~2 h","Quiet regional roads","Pamukkale","Lake Salda",[]],
+ ["Lake Salda to Fethiye","220 km","~3 h","Mountain roads, watch for fog and ice","Lake Salda","Fethiye",[]],
+ ["Fethiye to Patara","75 km","~1.25 h","D400 coastal road","Fethiye","Patara Beach",[]],
+ ["Patara to Kaş","50 km","~1 h","Cliff road with sea views, passes Kalkan","Patara Beach","Kaş",["Kalkan"]],
+ ["Kaş to Demre","50 km","~1 h","Coastal road","Kaş","Demre",[]],
+ ["Demre to Antalya","140 km","~2.25 h","D400, mostly good road","Demre","Antalya Airport",[]]
+];
+function drawLegs(){
+  var rows=LEGS.map(function(l){
+    return '<tr><td><b>'+esc(l[0])+'</b></td><td>'+l[1]+'</td><td>'+l[2]+'</td><td>'+esc(l[3])+'</td><td><a target="_blank" rel="noopener" href="'+dir(l[4],l[5],l[6])+'">Open</a></td></tr>';
+  }).join("");
+  rows+='<tr class="sum"><td>Total</td><td>~950 km</td><td>~14 h</td><td colspan="2">Over Days 2 to 4, plus short stops</td></tr>';
+  $("legs").innerHTML=rows;
+  $("fullRoute").setAttribute("href",dir("Izmir Adnan Menderes Airport","Antalya Airport",["Ephesus Ancient City","Şirince","Pamukkale","Lake Salda","Fethiye","Patara Beach","Kaş","Demre"]));
+}
+
+/* ---------- Istanbul map ---------- */
+var IST=[
+ {n:"Sultanahmet",lon:28.978,lat:41.006,t:"Hagia Sophia, Blue Mosque and the Basilica Cistern are all within a few minutes’ walk. Day 5 afternoon.",q:"Sultanahmet Square, Istanbul",dx:-12,dy:20,a:"end"},
+ {n:"Topkapı Palace",lon:28.9834,lat:41.0115,t:"The sultans’ palace on the headland. Day 6 morning. Allow 2 to 3 hours.",q:"Topkapi Palace",dx:12,dy:-8},
+ {n:"Grand Bazaar",lon:28.968,lat:41.0107,t:"A covered maze of shops. Day 6 midday, with Turkish coffee and baklava.",q:"Grand Bazaar Istanbul",dx:-12,dy:-8,a:"end"},
+ {n:"Eminönü",lon:28.9705,lat:41.0172,t:"Ferry docks, the Spice Bazaar and the fish sandwich boats. Day 6.",q:"Eminönü Pier",dx:12,dy:18},
+ {n:"Karaköy",lon:28.977,lat:41.0225,t:"Good base for cafés, pastry shops and meyhanes. Walk up to Galata from here.",q:"Karaköy Istanbul",dx:14,dy:4},
+ {n:"Galata Tower",lon:28.9742,lat:41.0256,t:"Climb for sunset on Day 5. The streets around it are full of cafés and shops.",q:"Galata Tower",dx:14,dy:-6},
+ {n:"Cihangir",lon:28.983,lat:41.0325,t:"A relaxed neighbourhood for a long Turkish breakfast. Day 6 morning.",q:"Cihangir Istanbul",dx:12,dy:4},
+ {n:"Balat",lon:28.9485,lat:41.0295,t:"Colourful lanes and cafés on the Golden Horn. Day 7 morning, with Chora Church nearby.",q:"Balat Istanbul",dx:-12,dy:4,a:"end"},
+ {n:"Ortaköy",lon:29.0265,lat:41.0475,t:"Waterside mosque, kumpir stalls and Bosphorus views. Day 7 afternoon.",q:"Ortaköy Istanbul",dx:-12,dy:4,a:"end"},
+ {n:"Kadıköy",lon:29.0295,lat:40.9905,t:"Asian side, reached by ferry from Eminönü. Dinner at Çiya Sofrası and the market. Day 6 evening.",q:"Kadıköy Istanbul",dx:12,dy:-12},
+ {n:"Moda",lon:29.0255,lat:40.9775,t:"A seaside park and waterfront for a sunset walk after dinner in Kadıköy. Day 6.",q:"Moda Istanbul",dx:12,dy:16}
+];
+function drawIst(){
+  var svg=$("istMap"),pLat=6000,pLon=4530,L0=28.92,T0=41.06;
+  function X(lon){return (lon-L0)*pLon+40;}
+  function Y(lat){return (T0-lat)*pLat+30;}
+  function P(arr){return arr.map(function(p){return X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1);}).join(" ");}
+  var marmara=[[28.92,40.99],[28.95,41.0],[28.975,41.008],[28.985,41.0165],[28.995,41.013],[29.005,41.004],[29.015,41.0],[29.02,40.985],[29.03,40.987],[29.026,40.972],[29.07,40.972],[29.07,40.96],[28.92,40.96]];
+  var h='<rect width="760" height="660" fill="var(--land)"/><polygon points="'+P(marmara)+'" fill="var(--sea)"/>';
+  var bos=[[28.995,41.014],[29.01,41.03],[29.035,41.047],[29.052,41.06]];
+  var horn=[[28.985,41.0185],[28.97,41.0198],[28.955,41.026],[28.945,41.034],[28.935,41.045],[28.925,41.056]];
+  h+='<polyline points="'+P(bos)+'" fill="none" stroke="var(--sea)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>';
+  h+='<polyline points="'+P(horn)+'" fill="none" stroke="var(--sea)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>';
+  h+='<text x="'+X(29.058)+'" y="'+Y(41.055)+'" font-size="13" fill="var(--muted)" font-style="italic" transform="rotate(35 '+X(29.058)+' '+Y(41.055)+')">Bosphorus</text>';
+  h+='<text x="'+X(28.945)+'" y="'+Y(41.02)+'" font-size="12" fill="var(--muted)" font-style="italic">Golden Horn</text>';
+  h+='<text x="'+X(28.945)+'" y="'+Y(40.975)+'" font-size="13" fill="var(--muted)" font-style="italic">Sea of Marmara</text>';
+  h+='<text x="40" y="70" font-size="13" fill="var(--muted)" font-weight="700">EUROPE</text><text x="650" y="620" font-size="13" fill="var(--muted)" font-weight="700">ASIA</text>';
+  h+='<path d="M'+X(28.9705)+' '+Y(41.0172)+' Q '+X(29.0)+' '+Y(40.995)+' '+X(29.0295)+' '+Y(40.9905)+'" fill="none" stroke="var(--accent2)" stroke-width="3" stroke-dasharray="5 5"/>';
+  IST.forEach(function(s,i){
+    var x=X(s.lon),y=Y(s.lat);
+    h+='<g class="pin" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.n)+'"><circle class="dot" cx="'+x+'" cy="'+y+'" r="9" fill="var(--accent)" stroke="var(--surface)" stroke-width="3"/>';
+    h+='<text x="'+(x+(s.dx||10))+'" y="'+(y+(s.dy||-10))+'" font-size="13" font-weight="700" fill="var(--ink)" text-anchor="'+(s.a||"start")+'" paint-order="stroke" stroke="var(--land)" stroke-width="4">'+esc(s.n)+'</text></g>';
+  });
+  svg.innerHTML=h;
+  function show(i){
+    var s=IST[i];
+    $("istDetail").innerHTML='<span class="tag">Istanbul</span><h3>'+esc(s.n)+'</h3><p>'+esc(s.t)+'</p><a class="btn" target="_blank" rel="noopener" href="'+gm(s.q)+'">Open on Maps</a><a class="btn alt" target="_blank" rel="noopener" href="'+gi(s.q)+'">Photos</a>';
+  }
+  Array.prototype.forEach.call(svg.querySelectorAll(".pin"),function(g){
+    var i=+g.getAttribute("data-i");
+    g.addEventListener("click",function(){show(i);});
+    g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(i);}});
+  });
+  show(0);
+}
+
+/* ---------- checklist ---------- */
+var TODO=["Book the Antalya to Istanbul flight (check IST vs SAW)","Confirm rental car, automatic, one-way drop-off at Antalya Airport","Ask the rental company for an HGS toll tag","Book hotels: Izmir, Pamukkale, Fethiye, Antalya, Istanbul","Book an airport transfer for the early flight on 26 Dec","Check which Istanbul airport the London flight uses","Check passport and e-visa requirements","Buy travel insurance","Get an eSIM or roaming plan","Download offline maps for the driving days","Check opening hours for Ephesus, Hierapolis, Topkapı","Buy Hagia Sophia and Topkapı tickets ahead where possible","Pack layers, rain jacket, scarf, power adapter","Get an Istanbulkart when you reach Istanbul"];
+function drawChecklist(){
+  var box=$("checklist"),state={};
+  try{state=JSON.parse(localStorage.getItem("turkey-checks")||"{}")||{};}catch(e){state={};}
+  var h="";
+  TODO.forEach(function(t,i){h+='<label><input type="checkbox" data-i="'+i+'"'+(state[i]?" checked":"")+'><span>'+esc(t)+'</span></label>';});
+  box.insertAdjacentHTML("beforeend",h);
+  box.addEventListener("change",function(e){
+    var c=e.target;if(c.type!=="checkbox")return;
+    state[c.getAttribute("data-i")]=c.checked;
+    try{localStorage.setItem("turkey-checks",JSON.stringify(state));}catch(err){}
+  });
+}
+
+drawRoad();drawDays();drawPlaces();drawFood();drawCulture();drawLegs();drawIst();drawChecklist();
+})();
+</script>
+</body>
+</html>
